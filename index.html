@@ -85,7 +85,44 @@
           </p>
           <!-- A COMPLETAR: construir o formulário com os seis campos e o botão de envio. -->
           <!-- Os estilos .formulario, .campo e .enviar já estão disponíveis no CSS. -->
+           <form action="#titulo-solicitacao" method="get" class="formulario">
+            <div class="campo">
+              <label for="responsibleName">Nome do responsável</label>
+              <input name="responsibleName" id="responsibleName" type="text" required>
+            </div>
+            
+            <div class="campo">
+              <label for="responsibleEmail">E-mail de contato</label>
+              <input name="responsibleEmail" id="responsibleEmail" type="email" required>
+            </div>
 
+            <div class="campo">
+              <label for="instancesQnt">Quantidade de instâncias</label>
+              <input name="instancesQnt" id="instancesQnt" type="number" min="1" max="10" step="1" required>
+            </div>
+
+            <div class="campo">
+              <label for="startDate">Data de início</label>
+              <input name="startDate" id="startDate" type="date" required>
+            </div>
+
+            <div class="campo">
+              <label for="applicationEnv">Ambiente da aplicação</label>
+              <select name="applicationEnv" id="applicationEnv" required>
+                <option value="" selected disabled hidden>Selecione um ambiente</option>
+                <option value="development">Desenvolvimento</option>
+                <option value="homologation">Homologação</option>
+                <option value="production">Produção</option>
+              </select>
+            </div>
+
+            <div class="campo">
+              <label for="requestDescription">Descrição da solicitação</label>
+              <textarea name="requestDescription" id="requestDescription"></textarea>
+            </div>
+
+            <button type="submit" class="enviar">Enviar solicitação</button>
+           </form>
         </div>
       </section>
     </main>
